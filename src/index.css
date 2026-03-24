@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+
+:root{
+    --my-bg:#fff;
+    --my-color:#000;
+    --my-primary:#fea928;
+    --my-secondary:#ed8900;
+    --my-hero-bg:#e7e7e6;
+    --my-Tphover:#000;
+    --my-violet:#ede9fe;
+    --my-orange:#ffedd4;
+    --my-green: #dbfce7;
+    --my-yellow:#fef9c2;
+}
+
+.darkMode{
+     --my-bg:#0f1724;
+    --my-color:#fff;
+    --my-primary:#705227;
+    --my-secondary:#ed8900;
+     --my-hero-bg:#030712;
+     --my-Tphover:#fea928;
+    --my-violet: #a684ff;
+    --my-orange:#ff8904;
+    --my-green:#05df72;
+    --my-yellow:#fdc700;
+}
+
+body{
+    background-color: var(--my-bg);
+    color: var(--my-color);
+}
+
+
